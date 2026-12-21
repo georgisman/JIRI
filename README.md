@@ -1,0 +1,42 @@
+# rate me, JIRI.
+
+**[Скачать для Mac · Download for Mac](https://github.com/georgisman/JIRI/releases/latest)**　 /　 Apple Silicon · macOS 14+ · RU / EN
+
+![Окно запуска JIRI с цветной точечной волной](welcome.png)
+
+## Быстрый старт
+
+1. В [последнем выпуске](https://github.com/georgisman/JIRI/releases/latest) скачай ZIP с **arm64** в имени. Распакуй и перенеси **JIRI.app** в «Программы».
+2. Сборка подписана локально без нотариального заверения Apple. Если macOS не узнаёт разработчика, убедись, что файл получен из этого репозитория и ты ему доверяешь. После попытки запуска открой «Системные настройки → Конфиденциальность и безопасность» и следуй [инструкции Apple](https://support.apple.com/ru-ru/102445). Для обычной установки терминал не нужен.
+3. Открой папку через **⌘O**. Пробел открывает кадр. Стрелки листают. Цифры **1–5** ставят звёзды, **0** снимает оценку. **Esc** возвращает в сетку.
+4. В меню **…** выбери кадры с нужной оценкой и скопируй их в новую подпапку. Перед переносом или переименованием проверь выборку и сделай резервную копию. Каждый файл получает свой номер, в том числе в паре RAW и JPEG.
+
+### Во время отбора
+
+| Клавиши | Действие |
+| --- | --- |
+| S / D | Проверить резкость / посмотреть детали в светах и тенях |
+| C / F | Приблизить / скрыть панели |
+| P / E | Метка фокуса / предупреждения о закрытых глазах |
+| B | Показать или скрыть диафильм. Выбери сторону на кнопке с киноплёнкой |
+| ⌘Ъ или ⌘] | Повернуть текущий кадр или выделение на 90° по часовой стрелке |
+| ⌘, | Подложка, язык, сочетания клавиш, помощник и обновления |
+| ? | Справка и список изменений |
+
+**Папки и файлы.** Нажми на путь сверху, чтобы перейти выше, или выбери подпапку над сеткой. Перетаскивание меняет порядок в JIRI. Сортировка по месту использует GPS из файла. Меню «…» позволяет выбрать по рейтингу, переименовать, переместить или скопировать файлы вместе с XMP.
+
+**Оригиналы и XMP.** Режимы проверки меняют только отображение. Для поддерживаемых камер используется RAW, иначе превью. Утраченные детали восстановить нельзя. Поворот и звёзды записываются рядом с фото в XMP. Для JPEG с одноимённым RAW используется отдельный .JPG.xmp, который могут игнорировать другие программы. Дождись завершения записи перед отключением диска.
+
+**Подсказки.** Метка фокуса показывает координаты из файла. Она не гарантирует резкость. Распознавание лиц, морганий и сходства с отбором работает локально и может ошибаться. Для подсказок по отбору включи обучение, поставь звёзды минимум пяти кадрам и явно поставь 0 ещё пяти. При смене папки или выходе примеры очищаются.
+
+**Обновления.** В версии 0.4.0 и новее открой «Настройки → Обновить…». JIRI проверит подписанный выпуск с GitHub и предложит установку. Список изменений доступен через «Справка → Что нового».
+
+## English
+
+Download the **arm64 ZIP** from [Releases](https://github.com/georgisman/JIRI/releases/latest). Unzip and move **JIRI.app** to Applications. This build is ad hoc signed and has not been notarized by Apple. Only open a download you trust. If macOS blocks first launch, follow [Apple’s instructions](https://support.apple.com/en-us/102445).
+
+Choose **EN** in the quick guide. Use **⌘O** to open a folder, **Space** to review, arrow keys to browse, **1–5** to rate, **0** to clear and **Esc** to return. Use **S** for focus, **D** for tonal range, **B** for the filmstrip and **⌘]** to rotate. Drag thumbnails to reorder. The **…** menu selects by rating, renames, copies or moves files with sidecars. Keep backups before batch operations. Files are numbered individually.
+
+The viewer switches to the preview when RAW rendering is unavailable. Focus coordinates and on-device face suggestions can be inaccurate. Viewing modes leave photos untouched. Ratings and rotation are saved in sidecar XMP. Other apps may ignore the separate JPEG sidecar in RAW/JPEG pairs. Use **Settings → Update…** from 0.4.0 onwards. See **Help → What's New** for changes.
+
+© [@georgisman](https://github.com/georgisman)
