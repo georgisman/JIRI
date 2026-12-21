@@ -2,9 +2,17 @@
 
 **[Скачать для Mac · Download for Mac](https://github.com/georgisman/JIRI/releases/latest)**　 /　 Apple Silicon · macOS 14+ · RU / EN
 
+**[Windows x64 · Setup.exe](https://github.com/georgisman/JIRI/releases/download/win-v0.4.0/JIRI-0.4.0-Windows-x64-Setup.exe)**　 /　 [Portable ZIP](https://github.com/georgisman/JIRI/releases/download/win-v0.4.0/JIRI-0.4.0-Windows-x64-Portable.zip)　 /　 [Примечания · Release notes](https://github.com/georgisman/JIRI/releases/tag/win-v0.4.0)　 /　 Preview · RU / EN
+
 ![Окно запуска JIRI с цветной точечной волной](welcome.png)
 
-## Быстрый старт
+## Windows x64
+
+Запусти **Setup.exe** или распакуй портативный ZIP целиком. В установщик включены .NET и LibRaw. Первая версия для Windows пока без подписи Authenticode. Windows может предупредить о неизвестном издателе. Проверяй ссылку и контрольные суммы в релизе.
+
+Открой папку через **Ctrl+O**. Пробел открывает фото, **1–5** ставят звёзды, **0** снимает оценку. **Ctrl+Ъ** поворачивает выделение на 90°, **S** проверяет резкость, **D** помогает оценить света и тени, **B** включает диафильм. **F1** открывает справку. Подсказки по глазам работают локально и могут ошибаться. Рейтинги и повороты сохраняются в XMP. Для знакомства с пакетными операциями используй копии файлов.
+
+## Быстрый старт на Mac
 
 1. В [последнем выпуске](https://github.com/georgisman/JIRI/releases/latest) скачай ZIP с **arm64** в имени. Распакуй и перенеси **JIRI.app** в «Программы».
 2. Сборка подписана локально без нотариального заверения Apple. Если macOS не узнаёт разработчика, убедись, что файл получен из этого репозитория и ты ему доверяешь. После попытки запуска открой «Системные настройки → Конфиденциальность и безопасность» и следуй [инструкции Apple](https://support.apple.com/ru-ru/102445). Для обычной установки терминал не нужен.
@@ -33,7 +41,9 @@
 
 ## English
 
-Download the **arm64 ZIP** from [Releases](https://github.com/georgisman/JIRI/releases/latest). Unzip and move **JIRI.app** to Applications. This build is ad hoc signed and has not been notarized by Apple. Only open a download you trust. If macOS blocks first launch, follow [Apple’s instructions](https://support.apple.com/en-us/102445).
+**Windows x64 preview.** Run the Setup.exe above or extract the entire portable ZIP. This preview is unsigned. Verify the release source and the published checksums. Press Ctrl+O to open a folder, Space to review, Ctrl+] to rotate and F1 for the quick guide. Use a copy of your photos when first trying batch operations.
+
+**macOS.** Download the **arm64 ZIP** from [Releases](https://github.com/georgisman/JIRI/releases/latest). Unzip and move **JIRI.app** to Applications. This build is ad hoc signed and has not been notarized by Apple. Only open a download you trust. If macOS blocks first launch, follow [Apple’s instructions](https://support.apple.com/en-us/102445).
 
 Choose **EN** in the quick guide. Use **⌘O** to open a folder, **Space** to review, arrow keys to browse, **1–5** to rate, **0** to clear and **Esc** to return. Use **S** for focus, **D** for tonal range, **B** for the filmstrip and **⌘]** to rotate. Drag thumbnails to reorder. The **…** menu selects by rating, renames, copies or moves files with sidecars. Keep backups before batch operations. Files are numbered individually.
 
