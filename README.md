@@ -4,7 +4,7 @@
 
 **[Windows x64 · Setup.exe](https://github.com/georgisman/JIRI/releases/download/win-v0.4.1/JIRI-0.4.1-Windows-x64-Setup.exe)**　 /　 [Portable EXE](https://github.com/georgisman/JIRI/releases/download/win-v0.4.1/JIRI-0.4.1-Windows-x64-Portable.exe)　 /　 [Примечания · Release notes](https://github.com/georgisman/JIRI/releases/tag/win-v0.4.1)　 /　 Preview · RU / EN
 
-![Окно запуска JIRI с цветной точечной волной](welcome.png)
+![JIRI 0.5.1 на Mac. Над цветной волной расположена компактная панель с Карми](welcome.png?v=0.5.1)
 
 ## Windows x64
 
@@ -18,11 +18,20 @@
 
 1. В [последнем выпуске](https://github.com/georgisman/JIRI/releases/latest) скачай ZIP с **arm64** в имени. Распакуй и перенеси **JIRI.app** в «Программы».
 2. Сборка подписана локально без нотариального заверения Apple. Если macOS не узнаёт разработчика, убедись, что файл получен из этого репозитория и ты ему доверяешь. После попытки запуска открой «Системные настройки → Конфиденциальность и безопасность» и следуй [инструкции Apple](https://support.apple.com/ru-ru/102445). Для обычной установки терминал не нужен.
-3. Открой папку через **⌘O**. Пробел открывает кадр. Стрелки листают. Цифры **1–5** ставят звёзды, **0** снимает оценку. **Esc** возвращает в сетку.
+3. Открой папку через **⌘O**. Пробел открывает кадр. **←** и **→** листают. Цифры **1–5** ставят звёзды, **0** снимает оценку. **Esc** возвращает в сетку.
 4. Двойной клик по кадру или нажатие двумя пальцами открывает меню. **⌘C** и **⌘V** копируют выбранные снимки вместе с XMP в другую папку. В сетке 0–5 и звёзды внизу действуют на всё выделение.
 5. В меню **…** выбери кадры с нужной оценкой и скопируй их в новую подпапку. Перед переносом или переименованием проверь выборку и сделай резервную копию. Каждый файл получает свой номер, в том числе в паре RAW и JPEG.
 
-### Новое на Mac в 0.5.0
+### Новое на Mac в 0.5.1
+
+Вкладки, путь и инструменты занимают одну строку. Нажми на имя активной папки, чтобы перейти выше или скопировать путь. Если все вкладки не помещаются, открой список кнопкой с двумя квадратами.
+
+- **↑ и ↓** в сетке перемещают по рядам. Удерживай **Shift**, чтобы выделить диапазон. В крупном просмотре **↑** по умолчанию ставит одну звезду, **↓** снимает оценку.
+- **★** оставляет кадры с 1–5 звёздами. **⌘A** и массовая оценка в этом режиме действуют только на видимые кадры. Нажми **★** ещё раз, чтобы вернуть всю съёмку.
+- При быстром листании JIRI использует превью, которые уже загружаются. Сохранение сессии идёт в фоне.
+- Нажми на Карми, чтобы она подпрыгнула с сердечками, или погладь её курсором. В перерыве она охотится за хвостом и спит на спине.
+
+### Папки и вкладки
 
 В «Файлах» можно открыть карту памяти и рабочий диск рядом, переключать список и плитки, менять размер превью и искать по имени. **Tab** меняет активную панель. Перетащи выделение или нажми **F5** для копирования. **F6** перемещает файлы. Папки можно копировать целиком. JIRI заново читает каждую копию и сравнивает SHA-256. При перемещении исходники отправляются в Корзину только после проверки всей очереди. Если Корзина недоступна, проверь обе папки. Для карт памяти выбирай копирование.
 
@@ -61,11 +70,15 @@
 
 Double-click a photo on Mac for the file menu. Use ⌘C and ⌘V to copy photos with sidecars. On both platforms 0–5 rate the entire grid selection.
 
-**Mac 0.5.0.** Open up to five tabs with ⌘T. Use ⌘F for two file panes and ⌥] to pin the right pane. Tab switches panes. Drag or press F5 to copy. F6 moves files to the destination and sends the originals to Trash after verifying all copies with SHA-256. Use copy for memory cards and folders. Press ⇧P for focus peaking, ⇧H for the detail map, K for optional crop guides on supported ARW or DNG files, and ⇧O for tab statistics.
+**New in Mac 0.5.1.** Tabs, the active path and controls fit in one row. Click the folder name to navigate up or copy its path. In the grid, ↑ and ↓ move between rows. Hold Shift to select a range. In Review, ↑ sets one star and ↓ clears the rating by default. Click ★ to show only photos rated 1–5. With this filter on, ⌘A and batch ratings affect visible photos only. Click ★ again to see the full folder.
+
+JIRI reuses previews that are already loading and saves your session in the background. Click Karmi for hearts or pet her with your pointer. When idle, she may chase her tail or nap on her back.
+
+**Files and tabs.** Open up to five tabs with ⌘T. Use ⌘F for two file panes and ⌥] to pin the right pane. Tab switches panes. Drag or press F5 to copy. F6 moves files to the destination and sends the originals to Trash after verifying all copies with SHA-256. Use copy for memory cards and folders. Press ⇧P for focus peaking, ⇧H for the detail map, K for optional crop guides on supported ARW or DNG files, and ⇧O for tab statistics.
 
 Personal learning runs automatically on this Mac after at least five picks and five explicit zeros with readable previews. Local training examples persist across sessions. Clear them in Settings → Assistant → Forget examples. JIRI does not send your photos or decisions to the developer.
 
-Choose **EN** in the quick guide. Use **⌘O** to open a folder, **Space** to review, arrow keys to browse, **1–5** to rate, **0** to clear and **Esc** to return. Use **S** for focus, **D** for tonal range, **B** for the filmstrip and **⌘]** to rotate. Drag thumbnails to reorder. The **…** menu selects by rating, renames, copies or moves files with sidecars. Keep backups before batch operations. Files are numbered individually.
+Choose **EN** in the quick guide. Use **⌘O** to open a folder, **Space** to review, **←** and **→** to browse, **1–5** to rate, **0** to clear and **Esc** to return. Use **S** for focus, **D** for tonal range, **B** for the filmstrip and **⌘]** to rotate. Drag thumbnails to reorder. The **…** menu selects by rating, renames, copies or moves files with sidecars. Keep backups before batch operations. Files are numbered individually.
 
 The viewer switches to the preview when RAW rendering is unavailable. Focus coordinates and on-device face suggestions can be inaccurate. Viewing modes leave photos untouched. Ratings and rotation are saved in sidecar XMP. Other apps may ignore the separate JPEG sidecar in RAW/JPEG pairs. Use **Settings → Update…** from 0.4.0 onwards. See **Help → What's New** for changes.
 
